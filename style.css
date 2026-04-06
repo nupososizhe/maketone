@@ -1,0 +1,98 @@
+.container{
+    margin:0 auto;
+    max-width: 1280px;
+    background-color: whitesmoke;
+}
+.oneblock{
+    background-color: white;
+    width: 400px;
+    height: 200px;
+    border-radius: 3cap;
+    margin-left: 50px;
+    padding: 15px;
+}
+.twoblock{
+    background-color: blue;
+    width: 400px;
+    height: 200px;
+    border-radius: 3cap;
+    margin-right: 50px;
+    padding: 15px;
+}
+.onesec{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+}
+.twosec{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+}
+.fourblock{
+    background-color: white;
+    width: 400px;
+    height: 200px;
+    border-radius: 3cap;
+    margin-right: 50px;
+    padding: 15px;
+}
+.threeblock{
+    background-color: blue;
+    width: 400px;
+    height: 200px;
+    border-radius: 3cap;
+    margin-left: 50px;
+    padding: 15px;
+}
+.threesec{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+}
+.fiveblock{
+    background-color: white;
+    width: 400px;
+    height: 200px;
+    border-radius: 3cap;
+    margin-left: 50px;
+    padding: 15px;
+}
+.sixblock{
+    background-color: blue;
+    width: 400px;
+    height: 200px;
+    border-radius: 3cap;
+    margin-right: 50px;
+    padding: 15px;
+}
+.foursec{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+}
+.sevenblock{
+    background-color: white;
+    border-radius: 3cap;
+    width: 350px;
+    height: 100px;
+    padding: 15px;
+}
+.ethblock{
+    background-color: white;
+    border-radius: 3cap;
+    width: 350px;
+    height: 100px;
+    padding: 15px;
+}
+.nineblock{
+    background-color: white;
+    border-radius: 3cap;
+    width: 350px;
+    height: 100px;
+    padding: 15px;
+}
+header{
+    padding: 15px;
+    margin-left: 70px;
+}
